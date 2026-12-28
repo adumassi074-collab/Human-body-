@@ -1,1 +1,33 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<title>Human Body Explorer</title>
+<style>
+body{font-family:Arial;background:#f0f8ff;text-align:center;padding:20px}
+h1{color:#e91e63}
+.card{background:white;padding:20px;margin:15px;border-radius:15px}
+button{background:#0E9F3D;color:white;padding:10px 20px;border:none;border-radius:10px;font-size:16px}
+#info{background:#fff3cd;padding:15px;border-radius:15px;margin-top:15px;text-align:left}
+</style>
+</head>
+<body>
+<h1>🧠 Human Body Explorer</h1>
+<p>Click any part to learn about it!</p>
+<div class="card"><h2>🧠 Brain</h2><button onclick="show('brain')">Learn About Brain</button></div>
+<div class="card"><h2>❤️ Heart</h2><button onclick="show('heart')">Learn About Heart</button></div>
+<div class="card"><h2>🫁 Lungs</h2><button onclick="show('lungs')">Learn About Lungs</button></div>
+<div class="card"><h2>🦴 Bones</h2><button onclick="show('bones')">Learn About Bones</button></div>
+<div class="card"><h2>👀 Eyes</h2><button onclick="show('eyes')">Learn About Eyes</button></div>
+<div id="info"><h3>👋 Welcome!</h3><p>Click any button above to learn.</p></div>
+<script>
+function show(part){
+let info=document.getElementById("info");
+if(part=="brain"){info.innerHTML="<h3>🧠 Brain</h3><p>Your brain controls everything! It helps you think, remember, and move. It has about 86 billion neurons.</p><p><b>Fun Fact:</b> Your brain works even when you sleep!</p>";}
+if(part=="heart"){info.innerHTML="<h3>❤️ Heart</h3><p>Your heart pumps blood all over your body. It beats about 100,000 times every day!</p><p><b>Fun Fact:</b> Your heart is the size of your fist.</p>";}
+if(part=="lungs"){info.innerHTML="<h3>🫁 Lungs</h3><p>Your lungs help you breathe. You breathe in oxygen and breathe out carbon dioxide.</p><p><b>Fun Fact:</b> You breathe about 20,000 times a day!</p>";}
+if(part=="bones"){info.innerHTML="<h3>🦴 Bones</h3><p>You have 206 bones. They hold your body up and protect your organs.</p><p><b>Fun Fact:</b> Babies are born with 300 bones!</p>";}
+if(part=="eyes"){info.innerHTML="<h3>👀 Eyes</h3><p>Your eyes help you see the world. They can see millions of colours!</p><p><b>Fun Fact:</b> You blink about 15 times every minute.</p>";}
+}
+</script>
+</body>
+</html>
